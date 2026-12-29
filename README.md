@@ -5,8 +5,8 @@ Sipariş takip programının iş emri bölümü: iş emrinin açılmasından kap
 **İçindekiler**
 
 - [Genel akış](#genel-akış)
-- [İş emri durumları](#iş-emri-durumları)
-- [İş emri sayfası](#iş-emri-sayfası)
+- [Durumlar](#durumlar)
+- [Sayfa bilgileri](#sayfa-bilgileri)
 - [Stok nasıl değişir](#stok-nasıl-değişir)
 - [Örnek](#örnek)
 - [Bölümler](#bölümler)
@@ -35,7 +35,7 @@ flowchart LR
 | 4 | Kalite Onayı | Kabul edilen miktar girilir, kalite onayı verilir |
 | 5 | İş Emri Kapatma | İş emri kapatılır, ürün stoğa geçer |
 
-## İş emri durumları
+## Durumlar
 
 | Durum | Anlamı |
 |---|---|
@@ -46,7 +46,7 @@ flowchart LR
 | Kapatıldı | Ürün stoğa geçti |
 | İptal | İş emri iptal edildi, ayrılan malzemeler serbest kaldı |
 
-## İş emri sayfası
+## Sayfa bilgileri
 
 **Alanlar**
 
